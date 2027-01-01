@@ -1,0 +1,7 @@
+﻿category,false_positives,false_negatives,true_positives,true_negatives
+Dosage,12,2,163,3077
+Efficacy,56,39,1229,1930
+Metabolism/PK,38,2,562,2652
+Other,90,7,161,2996
+PD,1,0,3,3250
+Toxicity,52,25,1124,2053

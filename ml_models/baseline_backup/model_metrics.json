@@ -1,0 +1,15 @@
+{
+    "subset_accuracy": 0.9164105716041795,
+    "micro_f1": 0.9524089306698003,
+    "macro_f1": 0.9132948569494052,
+    "training_records": 12863,
+    "testing_records": 3254,
+    "categories": [
+        "Dosage",
+        "Efficacy",
+        "Metabolism/PK",
+        "Other",
+        "PD",
+        "Toxicity"
+    ]
+}

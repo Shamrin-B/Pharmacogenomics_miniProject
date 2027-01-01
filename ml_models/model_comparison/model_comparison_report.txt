@@ -1,0 +1,12 @@
+MODEL PERFORMANCE COMPARISON
+======================================================================
+
+                                Model  Subset Accuracy  Micro F1  Macro F1  Weighted F1
+Experiment 3 - Threshold Optimization           0.9369    0.9614    0.9609       0.9614
+                       Baseline Model           0.9164    0.9524    0.9133          NaN
+       Experiment 2 - Improved TF-IDF           0.9109    0.9492    0.9115          NaN
+
+MODEL SELECTED BASED ON MACRO F1
+----------------------------------------------------------------------
+Model: Experiment 3 - Threshold Optimization
+Macro F1: 0.9609

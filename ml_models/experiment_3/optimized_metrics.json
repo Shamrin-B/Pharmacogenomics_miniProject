@@ -1,0 +1,14 @@
+{
+    "default_threshold_metrics": {
+        "Subset Accuracy": 0.9210935073004038,
+        "Micro F1": 0.9557338086749851,
+        "Macro F1": 0.9311106967944918,
+        "Weighted F1": 0.9566640499839993
+    },
+    "optimized_threshold_metrics": {
+        "Subset Accuracy": 0.9369369369369369,
+        "Micro F1": 0.9613876319758673,
+        "Macro F1": 0.960929625732932,
+        "Weighted F1": 0.9613616084940145
+    }
+}

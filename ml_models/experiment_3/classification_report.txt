@@ -1,0 +1,13 @@
+               precision    recall  f1-score   support
+
+       Dosage       0.96      0.98      0.97       175
+     Efficacy       0.97      0.96      0.97      1283
+Metabolism/PK       0.94      0.97      0.96       513
+        Other       0.92      0.90      0.91       192
+           PD       1.00      1.00      1.00         4
+     Toxicity       0.95      0.98      0.96      1128
+
+    micro avg       0.96      0.97      0.96      3295
+    macro avg       0.96      0.97      0.96      3295
+ weighted avg       0.96      0.97      0.96      3295
+  samples avg       0.96      0.97      0.96      3295
